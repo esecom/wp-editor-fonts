@@ -1,0 +1,175 @@
+# Copyright (C) 2026 ES eCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: [ESeCom] Editor Fonts 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/esecom-editor-fonts\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Language: de_DE_formal\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T18:56:15+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: esecom-editor-fonts\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: esecom-editor-fonts.php
+msgid "[ESeCom] Editor Fonts"
+msgstr "[ESeCom] Editor-Schriften"
+
+#. Plugin URI of the plugin
+#: esecom-editor-fonts.php
+msgid "https://github.com/esecom/wp-editor-fonts"
+msgstr ""
+
+#. Description of the plugin
+#: esecom-editor-fonts.php
+msgid "Makes your website's fonts selectable in the block editor – for classic themes such as Kadence, which manage fonts in the Customizer instead of theme.json. Own font files can be added and are served locally."
+msgstr "Macht die Schriften der Website im Block-Editor auswählbar – für klassische Themes wie Kadence, die Schriften im Customizer statt in der theme.json pflegen. Eigene Schriftdateien lassen sich ergänzen und werden lokal eingebunden."
+
+#. Author of the plugin
+#: esecom-editor-fonts.php
+msgid "ES eCommerce"
+msgstr ""
+
+#. Author URI of the plugin
+#: esecom-editor-fonts.php
+msgid "https://es-ecommerce.de"
+msgstr ""
+
+#: admin/class-admin.php:36
+#: admin/class-admin.php:37
+#: admin/class-admin.php:133
+msgid "Editor fonts"
+msgstr "Editor-Schriften"
+
+#: admin/class-admin.php:68
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: admin/class-admin.php:134
+msgid "The fonts listed here appear in the block editor under Typography → Font. Classic themes such as Kadence manage their fonts in the Customizer, so the editor does not offer them without this plugin."
+msgstr "Die hier aufgeführten Schriften erscheinen im Block-Editor unter Typografie → Schrift. Klassische Themes wie Kadence pflegen ihre Schriften im Customizer, deshalb bietet der Editor sie ohne dieses Plugin nicht an."
+
+#: admin/class-admin.php:139
+msgid "Fonts of the theme"
+msgstr "Schriften des Themes"
+
+#: admin/class-admin.php:144
+msgid "Offer the fonts chosen in the Kadence Customizer"
+msgstr "Im Kadence-Customizer gewählte Schriften anbieten"
+
+#. translators: %s: list of font names
+#: admin/class-admin.php:150
+#, php-format
+msgid "Found: %s. Kadence loads these fonts itself."
+msgstr "Gefunden: %s. Kadence lädt diese Schriften selbst."
+
+#: admin/class-admin.php:152
+msgid "No fonts set in the Kadence Customizer yet."
+msgstr "Im Kadence-Customizer sind noch keine Schriften eingestellt."
+
+#: admin/class-admin.php:155
+msgid "Open the Customizer"
+msgstr "Customizer öffnen"
+
+#: admin/class-admin.php:159
+msgid "The fonts of the Kadence theme are detected automatically. Your current theme is not supported for automatic detection – add its fonts below."
+msgstr "Die Schriften des Themes Kadence werden automatisch erkannt. Ihr aktuelles Theme wird nicht automatisch erkannt – tragen Sie seine Schriften unten ein."
+
+#: admin/class-admin.php:162
+msgid "Own fonts"
+msgstr "Eigene Schriften"
+
+#: admin/class-admin.php:163
+msgid "One row per font file. Rows with the same name form one font family (e.g. regular and bold). Without a file, the font must already be loaded by the theme or another plugin. Font files are served from your own website – no connection to Google or other services."
+msgstr "Eine Zeile pro Schriftdatei. Zeilen mit demselben Namen bilden eine Schriftfamilie (z. B. normal und fett). Ohne Datei muss das Theme oder ein anderes Plugin die Schrift schon laden. Schriftdateien kommen von Ihrer eigenen Website – keine Verbindung zu Google oder anderen Diensten."
+
+#: admin/class-admin.php:168
+#: admin/class-admin.php:240
+msgid "Name"
+msgstr "Name"
+
+#: admin/class-admin.php:169
+#: admin/class-admin.php:242
+msgid "Fallback"
+msgstr "Ersatzschrift"
+
+#: admin/class-admin.php:170
+#: admin/class-admin.php:249
+msgid "Weight"
+msgstr "Stärke"
+
+#: admin/class-admin.php:171
+#: admin/class-admin.php:256
+msgid "Style"
+msgstr "Stil"
+
+#: admin/class-admin.php:172
+msgid "Font file (WOFF2, WOFF, TTF, OTF)"
+msgstr "Schriftdatei (WOFF2, WOFF, TTF, OTF)"
+
+#: admin/class-admin.php:173
+#: admin/class-admin.php:265
+msgid "Remove"
+msgstr "Entfernen"
+
+#: admin/class-admin.php:185
+msgid "Add font"
+msgstr "Schrift hinzufügen"
+
+#: admin/class-admin.php:190
+msgid "Preview: fonts in the editor"
+msgstr "Vorschau: Schriften im Editor"
+
+#: admin/class-admin.php:196
+msgid "The quick brown fox jumps over the lazy dog – 0123456789"
+msgstr "Franz jagt im komplett verwahrlosten Taxi quer durch Bayern – 0123456789"
+
+#: admin/class-admin.php:200
+msgid "Fonts loaded by the theme are only shown correctly on the website and in the editor; here they may appear in a substitute font."
+msgstr "Schriften, die das Theme lädt, erscheinen nur auf der Website und im Editor richtig; hier können sie in einer Ersatzschrift erscheinen."
+
+#: admin/class-admin.php:202
+msgid "No fonts yet."
+msgstr "Noch keine Schriften."
+
+#: admin/class-admin.php:236
+msgid "100–900 (variable font)"
+msgstr "100–900 (variable Schrift)"
+
+#: admin/class-admin.php:257
+msgid "Normal"
+msgstr "Normal"
+
+#: admin/class-admin.php:258
+msgid "Italic"
+msgstr "Kursiv"
+
+#: admin/class-admin.php:262
+msgid "optional"
+msgstr "optional"
+
+#: admin/class-admin.php:262
+msgid "Font file"
+msgstr "Schriftdatei"
+
+#: admin/class-admin.php:263
+msgid "Choose file"
+msgstr "Datei wählen"
+
+#: includes/class-fonts.php:102
+msgid "System font"
+msgstr "Systemschrift"
+
+#: assets/js/admin.js:39
+msgid "Choose font file"
+msgstr "Schriftdatei wählen"
+
+#: assets/js/admin.js:40
+msgid "Use this file"
+msgstr "Diese Datei verwenden"
